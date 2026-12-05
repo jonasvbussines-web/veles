@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:focus-visible { outline: 2px solid #C2305C; outline-offset: 3px; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .btn { @apply inline-flex items-center justify-center bg-berry px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-ink disabled:opacity-50; }
+  .btn-line { @apply inline-flex items-center justify-center border border-ink px-6 py-3 text-sm font-medium transition-colors hover:bg-ink hover:text-paper; }
+}
