@@ -1,12 +1,12 @@
 import Link from 'next/link';
+import Logo from './Logo';
 
 export default function Footer() {
   return (
     <footer className="mt-24 bg-ink text-paper">
       <div className="wrap grid gap-10 py-14 md:grid-cols-3">
         <div>
-          <p className="font-serif text-4xl font-semibold">veles</p>
-          <p className="mt-2 text-sm text-paper/70">Above the ordinary.</p>
+          <Logo variant="full" className="h-16 min-[640px]:h-20" />
         </div>
         <ul className="space-y-2 text-sm">
           <li><Link href="/shop" className="hover:underline">Obchod</Link></li>

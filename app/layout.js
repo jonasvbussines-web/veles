@@ -10,6 +10,10 @@ const serif = Cormorant_Garamond({ subsets: ['latin', 'latin-ext'], weight: ['50
 export const metadata = {
   title: { default: 'veles – Above the ordinary.', template: '%s | veles' },
   description: 'Kšiltovky, čepice a bucket haty z malých sérií.',
+  icons: {
+    icon: '/brand/veles_favicon_512.png',
+    apple: '/brand/veles_favicon_512.png',
+  },
 };
 
 export default function RootLayout({ children }) {
